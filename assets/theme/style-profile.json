@@ -1,0 +1,83 @@
+{
+  "$schema": "style-profile v1 — frozen visual spec for medical-academic-ppt-restyler",
+  "page": {
+    "aspect": "16:9",
+    "width_cm": 33.87,
+    "height_cm": 19.05,
+    "background": "FFFFFF"
+  },
+  "fonts": {
+    "cjk": "微软雅黑",
+    "latin": "Microsoft YaHei",
+    "weight": "bold-all",
+    "tiers": {
+      "slide_title_pt": 28.0,
+      "module_title_min_pt": 14.0,
+      "body_scale_mid": 1.25,
+      "body_scale_std": 1.28,
+      "body_scale_small": 1.32,
+      "small_box_scale": 1.15,
+      "numeric_emph_scale": 1.15,
+      "min_body_pt": 9.0
+    }
+  },
+  "palette": {
+    "primary_red": "C92535",
+    "primary_blue": "1663B4",
+    "deep_blue": "124AA8",
+    "navy": "0A3468",
+    "maroon": "6B2630",
+    "body_text": "263443",
+    "secondary_text": "687586",
+    "muted_text": "8B949E",
+    "legacy_navy_text": "173A66",
+    "divider_gray": "B9BEC5",
+    "white": "FFFFFF",
+    "light_fills": ["F4FAFD", "FBE9EA", "E4EDF8", "D9F0FA", "EAF6FC", "E7F4FC", "EAF4FB", "F6FBFE", "F8FBFD", "EEF4F8", "F7FBFD", "EFF6FB", "FCEDEF"],
+    "dark_fills": ["1663B4", "124AA8", "0A3468", "C92535", "6B2630", "173A66"],
+    "gradient_pairs": {
+      "1663B4": ["1663B4", "124AA8"],
+      "124AA8": ["124AA8", "0A3468"],
+      "C92535": ["C92535", "6B2630"],
+      "6B2630": ["6B2630", "6B2630"],
+      "0A3468": ["0A3468", "0A3468"]
+    },
+    "allowed": ["1663B4", "124AA8", "0A3468", "C92535", "6B2630", "263443", "687586", "8B949E", "173A66", "B9BEC5", "FFFFFF",
+                "F4FAFD", "FBE9EA", "E4EDF8", "D9F0FA", "EAF6FC", "E7F4FC", "EAF4FB", "F6FBFE", "F8FBFD", "EEF4F8", "F7FBFD", "EFF6FB", "FCEDEF",
+                "5B93D6", "E2636E", "3D6BA8", "B8D7E8", "B8E1F2", "CADDE8", "C9DDE8", "CBDDE8", "C5DCE8", "C8DCE9", "C9DCE8", "C7DCE9", "B6D7EA", "B9E1F2", "E9B7BE", "D4E6F0", "E2E8EE"],
+    "forbidden_new_hues": ["green", "purple", "yellow", "orange", "teal"]
+  },
+  "title_system": {
+    "position": "top-left",
+    "color": "C92535",
+    "bold": true,
+    "accent": "red short bar + gray long rule",
+    "footer": "section + page number bottom-right",
+    "institution_marks": "preserve unless user opts out"
+  },
+  "modules": {
+    "capsule_title": { "geom": "roundRect adj=50000", "height_cm": [0.8, 1.6], "min_width_cm": 3.5, "gradient": true, "shadow_alpha_pct": 22 },
+    "card": { "geom": "roundRect adj=10000", "min_area_cm2": 5.0, "shadow_alpha_pct": 14 },
+    "bottom_bar": { "fill": "1663B4", "text": "FFFFFF bold", "checkmark_badge": true },
+    "small_dots": "rect 0.25-0.45cm -> ellipse"
+  },
+  "icons": {
+    "family": "lucide",
+    "stroke_width": 2.6,
+    "size_capsule_white_cm": [0.56, 0.70],
+    "size_badge_cm": 0.66,
+    "badge_scheme": {
+      "1663B4": { "light": "5B93D6", "rim": "124AA8" },
+      "C92535": { "light": "E2636E", "rim": "6B2630" },
+      "124AA8": { "light": "3D6BA8", "rim": "0A3468" }
+    },
+    "badge_shadow": { "alpha_pct": 32, "dist_emu": 28000, "blur_emu": 50000 },
+    "consistency_rule": "all-or-none per sibling group",
+    "map_file": "assets/theme/icon-map.json"
+  },
+  "validation": {
+    "text_integrity": "ordered per-slide sequence compare, not multiset",
+    "regressions": ["empty a:ln/solidFill without color child", "text outside slide bounds", "label stacks", "off-palette fills/runs"],
+    "render": "PowerPoint COM -> WPS COM (KWPP) -> LibreOffice soffice"
+  }
+}
