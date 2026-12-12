@@ -13,11 +13,15 @@
 
 ## Runtime-only (not bundled)
 
-- Iconify API — used at runtime to fetch lucide SVG sources on cache miss. No code
-  or assets bundled.
-- Microsoft Edge (headless) — optional local renderer for SVG→PNG.
-- WPS Office / Microsoft PowerPoint / LibreOffice — optional local renderers for
-  final PNG preview export.
+- Iconify API — used at runtime to fetch lucide SVG sources on cache miss (legacy
+  v1 icon stage only; the v2 pipeline does not fetch anything). No code or assets
+  bundled.
+- Microsoft Edge (headless) — local layout engine for HTML preview screenshots and
+  DOM overflow/collision QA in the v2 pipeline. Not bundled.
+- Microsoft PowerPoint (COM automation via PowerShell) — local renderer for final
+  PPTX slide export and contact sheets. Not bundled; the PPTX is opened read-only
+  and never saved by the pipeline.
+- WPS Office / LibreOffice — alternative renderers not used by the v2 pipeline.
 
 ## Inspired-by acknowledgments (no code or assets copied)
 

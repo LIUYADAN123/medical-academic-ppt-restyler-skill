@@ -1,5 +1,11 @@
 # 已知坑与回归规则（改代码前必读）
 
+> v2 注意:本文部分条目引用 `scripts/common.py` 等旧版工具,现已移至
+> `scripts/legacy_v1/`。v2 管线中对应的防御实现:
+> 空 solidFill 黑描边 → `render_pptx.py` 从不写空 `<a:ln>`(只用显式
+> `line.fill.background()`);文字完整性 → `qa_content.py` 逐页文本包含检查。
+> 每一条坑本身仍然有效。
+
 本目录脚本是经过 42 页真实文档 + 三份异构测试文档验证的版本。
 修改任何 XML 操作前先读这里，每一条都真实踩过。
 
