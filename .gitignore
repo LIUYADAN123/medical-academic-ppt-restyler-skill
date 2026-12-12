@@ -1,0 +1,8 @@
+# Golden Sample 私有视觉参考——仅本地使用,严禁提交到公开仓库
+medical_academic_ppt_repair_pack*/
+private_reference_pages/
+__pycache__/
+*.pyc
+.DS_Store
+test_outputs/
+*.log

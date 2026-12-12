@@ -1,0 +1,1280 @@
+{
+  "schema_version": "2.0",
+  "source": "项目汇报.pptx",
+  "page_count": 42,
+  "slide_size_cm": [
+    33.87,
+    19.05
+  ],
+  "slides": [
+    {
+      "slide": 1,
+      "title": "项目封面：研究主题与研究属性",
+      "shape_counts": {
+        "autoshape": 9,
+        "text": 11
+      },
+      "pictures": 0,
+      "tables": [],
+      "common_shape_fills": {
+        "C92535": 1,
+        "E7F4FC": 1,
+        "FFFFFF": 1,
+        "1663B4": 1,
+        "EAF6FC": 1
+      },
+      "font_sizes_pt": [
+        15.4,
+        17.2,
+        17.5,
+        18.1,
+        18.8,
+        20.7,
+        28.0
+      ],
+      "layout_id": "L01",
+      "visual_structure": "封面。左侧项目类型+主标题+副标题+负责人；右侧TOD圆形主题图案和三枚器官/AI小圆标。",
+      "must_preserve": "不要把封面改为普通标题居中页。保留右侧视觉主体和左侧红色竖线。"
+    },
+    {
+      "slide": 2,
+      "title": "项目核心概览：从共病风险到器官损伤，再到辅助诊断",
+      "shape_counts": {
+        "text": 18,
+        "autoshape": 18,
+        "picture": 3
+      },
+      "pictures": 3,
+      "tables": [],
+      "common_shape_fills": {
+        "gradient": 4,
+        "FFFFFF": 4,
+        "F4FAFD": 3,
+        "C92535": 1,
+        "B9BEC5": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        12.1,
+        15.5,
+        16.0,
+        17.2,
+        20.0,
+        21.2,
+        28.0
+      ],
+      "layout_id": "L02",
+      "visual_structure": "三项并列任务卡：当前识别、未来预测、辅助解释；每张含胶囊标题、圆形字母徽记、主任务及说明。",
+      "must_preserve": "三卡间距一致；卡片标题语义不同但结构完全一致。"
+    },
+    {
+      "slide": 3,
+      "title": "1.1 临床背景：多种代谢与血压异常常在同一患者中共存",
+      "shape_counts": {
+        "text": 20,
+        "autoshape": 24,
+        "picture": 1
+      },
+      "pictures": 1,
+      "tables": [],
+      "common_shape_fills": {
+        "FFFFFF": 5,
+        "F4FAFD": 4,
+        "gradient": 3,
+        "1663B4": 3,
+        "C92535": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        11.5,
+        12.0,
+        12.1,
+        14.4,
+        15.5,
+        16.1,
+        16.2,
+        16.9,
+        17.2,
+        18.4,
+        28.0
+      ],
+      "layout_id": "L03",
+      "visual_structure": "代谢异常三因素→共同作用→四轴器官，再将临床关注问题列在右侧。",
+      "must_preserve": "必须表达从风险背景到器官损伤再到临床问题的方向性。"
+    },
+    {
+      "slide": 4,
+      "title": "1.1 临床痛点：整体风险分层不等于靶器官损伤诊断",
+      "shape_counts": {
+        "text": 21,
+        "autoshape": 14,
+        "picture": 10
+      },
+      "pictures": 10,
+      "tables": [],
+      "common_shape_fills": {
+        "gradient": 3,
+        "F4FAFD": 2,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "FFFFFF": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        15.5,
+        16.5,
+        18.8,
+        28.0
+      ],
+      "layout_id": "L04",
+      "visual_structure": "左右双栏：整体风险评估 vs 器官特异性判定，每侧 4 项。",
+      "must_preserve": "关键结论是两种评估不可互相替代。"
+    },
+    {
+      "slide": 5,
+      "title": "1.1 “早期”具有两个不同层次：当前识别与未来预测",
+      "shape_counts": {
+        "text": 21,
+        "autoshape": 14,
+        "picture": 10
+      },
+      "pictures": 10,
+      "tables": [],
+      "common_shape_fills": {
+        "gradient": 3,
+        "F4FAFD": 2,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "FFFFFF": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        15.5,
+        16.2,
+        18.6,
+        18.8,
+        28.0
+      ],
+      "layout_id": "L04",
+      "visual_structure": "左右双栏：当前亚临床损伤识别 vs 未来新发/进展预测，列出研究类型、索引点、终点/窗口和回答问题。",
+      "must_preserve": "用平行结构强调两个时间任务不同。"
+    },
+    {
+      "slide": 6,
+      "title": "1.2 国内外研究现状与待解决问题：四个方面",
+      "shape_counts": {
+        "text": 22,
+        "autoshape": 14,
+        "picture": 8
+      },
+      "pictures": 8,
+      "tables": [],
+      "common_shape_fills": {
+        "F4FAFD": 4,
+        "gradient": 4,
+        "C92535": 1,
+        "B9BEC5": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        13.0,
+        14.0,
+        14.5,
+        16.6,
+        28.0
+      ],
+      "layout_id": "L05",
+      "visual_structure": "2×2四块研究现状，每块有编号、已有研究、仍待解决两行，左蓝右红标签。",
+      "must_preserve": "四个部分独立，不要混合成普通列表。"
+    },
+    {
+      "slide": 7,
+      "title": "1.3 本项目拟解决的核心缺口与验证方式",
+      "shape_counts": {
+        "text": 23,
+        "autoshape": 12,
+        "picture": 7
+      },
+      "pictures": 7,
+      "tables": [],
+      "common_shape_fills": {
+        "gradient": 5,
+        "F4FAFD": 2,
+        "F8FBFD": 2,
+        "C92535": 1,
+        "B9BEC5": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        14.1,
+        14.4,
+        15.1,
+        15.5,
+        16.0,
+        28.0
+      ],
+      "layout_id": "L06",
+      "visual_structure": "四列矩阵：层次/当前问题/本项目拟回答/证据或验证方式，四行对应科学、纵向、方法、转化。",
+      "must_preserve": "强调“缺口—回答—证据”的对应。"
+    },
+    {
+      "slide": 8,
+      "title": "2.1 核心科学问题",
+      "shape_counts": {
+        "text": 10,
+        "autoshape": 11,
+        "picture": 3
+      },
+      "pictures": 3,
+      "tables": [],
+      "common_shape_fills": {
+        "gradient": 4,
+        "F4FAFD": 3,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "EAF6FC": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        15.5,
+        18.8,
+        23.8,
+        28.0
+      ],
+      "layout_id": "L07",
+      "visual_structure": "中央大号科学问题，底部三项拆解：当前识别、未来预测、辅助解释。",
+      "must_preserve": "核心问题占据视觉中心，三个支问题作为支撑。"
+    },
+    {
+      "slide": 9,
+      "title": "2.2 科学假设：三个可检验命题",
+      "shape_counts": {
+        "text": 21,
+        "autoshape": 13,
+        "picture": 6
+      },
+      "pictures": 6,
+      "tables": [],
+      "common_shape_fills": {
+        "gradient": 4,
+        "F4FAFD": 3,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "FFFFFF": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        14.7,
+        15.4,
+        15.5,
+        15.9,
+        16.2,
+        18.8,
+        28.0
+      ],
+      "layout_id": "L08",
+      "visual_structure": "三张假设卡片 H1/H2/H3；每张包含命题、对应研究、支持/否定判据。",
+      "must_preserve": "假设页必须兼顾命题和可检验的评价标准。"
+    },
+    {
+      "slide": 10,
+      "title": "2.3 总体目标",
+      "shape_counts": {
+        "text": 16,
+        "autoshape": 12,
+        "picture": 4
+      },
+      "pictures": 4,
+      "tables": [],
+      "common_shape_fills": {
+        "FFFFFF": 5,
+        "gradient": 4,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "0A3468": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        15.5,
+        16.0,
+        17.5,
+        21.8,
+        28.0
+      ],
+      "layout_id": "L09",
+      "visual_structure": "上方总体目标大字陈述；下方四项编号圆形+胶囊目标+短解释。",
+      "must_preserve": "视觉焦点先是总体目标，再是四个支撑目标。"
+    },
+    {
+      "slide": 11,
+      "title": "2.3 具体研究目标：五项任务逐层推进",
+      "shape_counts": {
+        "text": 13,
+        "autoshape": 14,
+        "picture": 5
+      },
+      "pictures": 5,
+      "tables": [],
+      "common_shape_fills": {
+        "1663B4": 4,
+        "F4FAFD": 3,
+        "F7FBFD": 2,
+        "C92535": 1,
+        "B9BEC5": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        15.5,
+        16.4,
+        28.0
+      ],
+      "layout_id": "L10",
+      "visual_structure": "五项目标纵向/横向编号清单，每项短标题+完整描述，底部递进关系总结。",
+      "must_preserve": "目标层级要清楚，不要用五张小卡片塞满。"
+    },
+    {
+      "slide": 12,
+      "title": "2.4 研究内容 A–D：输入、任务与阶段产出",
+      "shape_counts": {
+        "text": 27,
+        "autoshape": 16
+      },
+      "pictures": 0,
+      "tables": [],
+      "common_shape_fills": {
+        "F4FAFD": 4,
+        "C92535": 2,
+        "B9BEC5": 1,
+        "1663B4": 1,
+        "0A3468": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        12.1,
+        14.5,
+        15.5,
+        16.7,
+        17.2,
+        28.0
+      ],
+      "layout_id": "L11",
+      "visual_structure": "A–D四项研究内容，分别展示输入与阶段产出，底部归纳A/B证据、C分层、D转化。",
+      "must_preserve": "四项任务共用相同信息结构。"
+    },
+    {
+      "slide": 13,
+      "title": "3.1 总体研究设计：横断面研究与纵向队列相衔接",
+      "shape_counts": {
+        "text": 21,
+        "autoshape": 17,
+        "picture": 8
+      },
+      "pictures": 8,
+      "tables": [],
+      "common_shape_fills": {
+        "gradient": 3,
+        "EAF6FC": 2,
+        "F4FAFD": 2,
+        "C92535": 1,
+        "B9BEC5": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        13.1,
+        14.3,
+        15.5,
+        15.9,
+        16.8,
+        17.8,
+        18.8,
+        28.0
+      ],
+      "layout_id": "L12",
+      "visual_structure": "上游临床数据源和数据治理，随后分成横断面线与纵向线两条研究通路。",
+      "must_preserve": "必须明确两条研究线并行且最终汇合。"
+    },
+    {
+      "slide": 14,
+      "title": "3.2 研究对象与疾病组合分组",
+      "shape_counts": {
+        "text": 27,
+        "autoshape": 19,
+        "picture": 8
+      },
+      "pictures": 8,
+      "tables": [],
+      "common_shape_fills": {
+        "F4FAFD": 6,
+        "gradient": 4,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "EAF6FC": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        12.1,
+        12.4,
+        13.4,
+        13.8,
+        14.1,
+        15.5,
+        15.9,
+        18.8,
+        19.0,
+        28.0
+      ],
+      "layout_id": "L12",
+      "visual_structure": "源人群→核心共病队列→疾病组合参照亚组；底部左右并列纳排标准。",
+      "must_preserve": "展示筛选层级和纳排逻辑，不是单纯罗列标准。"
+    },
+    {
+      "slide": 15,
+      "title": "3.3 指标体系与数据窗口：明确候选变量及测量规则",
+      "shape_counts": {
+        "text": 25,
+        "autoshape": 26,
+        "picture": 3
+      },
+      "pictures": 3,
+      "tables": [],
+      "common_shape_fills": {
+        "F4FAFD": 7,
+        "gradient": 5,
+        "EAF6FC": 4,
+        "FFFFFF": 4,
+        "F6FBFE": 3
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        13.1,
+        13.4,
+        14.0,
+        14.7,
+        15.0,
+        15.5,
+        15.6,
+        28.0
+      ],
+      "layout_id": "L13",
+      "visual_structure": "七类候选变量组成上部矩阵；底部索引时点、预测变量窗口、结局判定窗口三卡。",
+      "must_preserve": "宽表与数据窗口的视觉层次必须分开。"
+    },
+    {
+      "slide": 16,
+      "title": "3.4 四轴TOD：主次层级及横断面/纵向候选终点",
+      "shape_counts": {
+        "text": 28,
+        "autoshape": 13,
+        "picture": 7
+      },
+      "pictures": 7,
+      "tables": [],
+      "common_shape_fills": {
+        "gradient": 6,
+        "F4FAFD": 2,
+        "F8FBFD": 2,
+        "C92535": 1,
+        "B9BEC5": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        12.1,
+        12.8,
+        13.0,
+        13.4,
+        14.5,
+        15.5,
+        28.0
+      ],
+      "layout_id": "L14",
+      "visual_structure": "四轴TOD五列矩阵，逐行显示研究层级、横断面候选终点、纵向候选终点和限制。",
+      "must_preserve": "肾脏主轴、心脏次轴、血管/眼底探索轴主次鲜明。"
+    },
+    {
+      "slide": 17,
+      "title": "3.5 衍生代谢指数：在原始指标基础上形成独立候选模型",
+      "shape_counts": {
+        "text": 20,
+        "autoshape": 15,
+        "picture": 6,
+        "group": 1
+      },
+      "pictures": 6,
+      "tables": [],
+      "common_shape_fills": {
+        "F4FAFD": 5,
+        "gradient": 5,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "0A3468": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        14.7,
+        15.4,
+        15.5,
+        16.2,
+        17.5,
+        18.8,
+        28.0
+      ],
+      "layout_id": "L15",
+      "visual_structure": "五个代谢衍生指数卡+一张使用规则卡，3×2结构。",
+      "must_preserve": "指数名称/组成/解释三层排布，避免大量公式。"
+    },
+    {
+      "slide": 18,
+      "title": "4.1 研究内容A：横断面TOD表型刻画与当前识别",
+      "shape_counts": {
+        "text": 21,
+        "autoshape": 16
+      },
+      "pictures": 0,
+      "tables": [],
+      "common_shape_fills": {
+        "F4FAFD": 6,
+        "1663B4": 6,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "gradient": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        13.8,
+        15.5,
+        15.7,
+        18.8,
+        28.0
+      ],
+      "layout_id": "L10",
+      "visual_structure": "六个步骤卡片按3×2排列：索引时点、TOD判定、疾病组合、关联非线性、逐级建模、泄漏审计。",
+      "must_preserve": "编号圆形+短标题+一段说明。"
+    },
+    {
+      "slide": 19,
+      "title": "4.1 横断面模型：逐级评价原始生化与衍生指数的增量价值",
+      "shape_counts": {
+        "text": 17,
+        "autoshape": 16,
+        "picture": 5
+      },
+      "pictures": 5,
+      "tables": [],
+      "common_shape_fills": {
+        "F4FAFD": 4,
+        "gradient": 4,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "0A3468": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        15.5,
+        15.9,
+        16.1,
+        16.2,
+        18.8,
+        20.0,
+        28.0
+      ],
+      "layout_id": "L16",
+      "visual_structure": "模型A→B→C→D四阶段横向流程，底部公平比较原则。",
+      "must_preserve": "模型递进用箭头，机器学习明确为可选。"
+    },
+    {
+      "slide": 20,
+      "title": "4.1 关键方法学控制：受限特征与完整面板分开评价",
+      "shape_counts": {
+        "text": 19,
+        "autoshape": 14,
+        "picture": 2
+      },
+      "pictures": 2,
+      "tables": [],
+      "common_shape_fills": {
+        "gradient": 3,
+        "F4FAFD": 2,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "FCEDEF": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        14.4,
+        15.5,
+        16.0,
+        16.2,
+        18.8,
+        28.0
+      ],
+      "layout_id": "L04",
+      "visual_structure": "先用醒目红色提示条说明UACR/eGFR循环定义，再左右对照受限特征与完整面板模式。",
+      "must_preserve": "红色警示条不能丢；双栏必须对称。"
+    },
+    {
+      "slide": 21,
+      "title": "4.2 研究内容B：纵向新发/进展TOD预测",
+      "shape_counts": {
+        "text": 18,
+        "autoshape": 14
+      },
+      "pictures": 0,
+      "tables": [],
+      "common_shape_fills": {
+        "C92535": 5,
+        "F4FAFD": 3,
+        "F8FBFD": 2,
+        "B9BEC5": 1,
+        "1663B4": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        13.8,
+        15.5,
+        15.6,
+        28.0
+      ],
+      "layout_id": "L17",
+      "visual_structure": "五条编号纵向流程：基线风险集、基线信息、随访、主要终点、评价。",
+      "must_preserve": "单行步骤比复杂卡片更清晰，编号圆徽记作为锚点。"
+    },
+    {
+      "slide": 22,
+      "title": "4.2 纵向预测：基线预测与动态更新遵循不同时间窗",
+      "shape_counts": {
+        "text": 25,
+        "autoshape": 17,
+        "picture": 8
+      },
+      "pictures": 8,
+      "tables": [],
+      "common_shape_fills": {
+        "FFFFFF": 5,
+        "gradient": 3,
+        "F4FAFD": 2,
+        "C92535": 1,
+        "B9BEC5": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        13.8,
+        14.4,
+        15.5,
+        16.0,
+        18.4,
+        18.8,
+        28.0
+      ],
+      "layout_id": "L18",
+      "visual_structure": "顶部基线/6/12/24月时间轴；底部基线预测与动态更新两个平行面板。",
+      "must_preserve": "时间先后是页面重点，不能把时间轴做成装饰。"
+    },
+    {
+      "slide": 23,
+      "title": "4.2 纵向统计方法：依据结局类型与随访结构选择模型",
+      "shape_counts": {
+        "text": 11,
+        "autoshape": 12,
+        "picture": 4
+      },
+      "pictures": 4,
+      "tables": [],
+      "common_shape_fills": {
+        "F4FAFD": 4,
+        "gradient": 4,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "0A3468": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        15.5,
+        17.5,
+        28.0
+      ],
+      "layout_id": "L19",
+      "visual_structure": "四种统计方法/结局处理卡片2×2，底部保留复杂度原则。",
+      "must_preserve": "统计方法卡片按同级四项排列。"
+    },
+    {
+      "slide": 24,
+      "title": "4.3 研究内容C：建立三层信息分层框架",
+      "shape_counts": {
+        "text": 9,
+        "autoshape": 10
+      },
+      "pictures": 0,
+      "tables": [],
+      "common_shape_fills": {
+        "gradient": 4,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "EAF6FC": 1,
+        "FBE9EA": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        15.5,
+        16.0,
+        16.9,
+        28.0
+      ],
+      "layout_id": "L20",
+      "visual_structure": "三层纵向堆叠：CKM背景→四轴TOD状态→轴特异模型概率。",
+      "must_preserve": "层级箭头/顺序必须可见，避免相加为总分的误读。"
+    },
+    {
+      "slide": 25,
+      "title": "4.3 模型验证：评价区分度、校准度与临床净获益",
+      "shape_counts": {
+        "text": 16,
+        "autoshape": 14,
+        "picture": 4
+      },
+      "pictures": 4,
+      "tables": [],
+      "common_shape_fills": {
+        "FFFFFF": 4,
+        "F4FAFD": 3,
+        "gradient": 3,
+        "C92535": 1,
+        "B9BEC5": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        14.8,
+        15.5,
+        17.5,
+        18.8,
+        20.7,
+        28.0
+      ],
+      "layout_id": "L19",
+      "visual_structure": "三大模型评价卡片：区分度、校准度、净获益；底部说明验证层级。",
+      "must_preserve": "三项评价维度必须并列。"
+    },
+    {
+      "slide": 26,
+      "title": "4.4 研究内容D：LLM/RAG生成式辅助诊断报告原型",
+      "shape_counts": {
+        "text": 17,
+        "autoshape": 20,
+        "picture": 7
+      },
+      "pictures": 7,
+      "tables": [],
+      "common_shape_fills": {
+        "FFFFFF": 7,
+        "F4FAFD": 6,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "EAF6FC": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        14.8,
+        15.5,
+        16.2,
+        17.2,
+        17.5,
+        28.0
+      ],
+      "layout_id": "L21",
+      "visual_structure": "结构化信息、模型结果、指南知识库汇入RAG/报告生成/规则校验，最终医生复核。",
+      "must_preserve": "多输入—处理—输出系统图，必须有连接关系。"
+    },
+    {
+      "slide": 27,
+      "title": "4.4 LLM/RAG对照实验：四组配置比较",
+      "shape_counts": {
+        "text": 19,
+        "autoshape": 16
+      },
+      "pictures": 0,
+      "tables": [],
+      "common_shape_fills": {
+        "F4FAFD": 4,
+        "C92535": 2,
+        "B9BEC5": 1,
+        "687586": 1,
+        "1663B4": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        14.5,
+        14.9,
+        15.1,
+        15.5,
+        20.0,
+        28.0
+      ],
+      "layout_id": "L11",
+      "visual_structure": "G0–G3四组LLM/RAG对照实验卡，分别写配置与评价目的。",
+      "must_preserve": "四组要用同一比较语法，不要只放名称。"
+    },
+    {
+      "slide": 28,
+      "title": "4.4 生成式报告评价指标与临床安全界限",
+      "shape_counts": {
+        "text": 25,
+        "autoshape": 16,
+        "picture": 2
+      },
+      "pictures": 2,
+      "tables": [],
+      "common_shape_fills": {
+        "gradient": 3,
+        "F4FAFD": 2,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "FFFFFF": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        13.6,
+        15.1,
+        15.5,
+        18.8,
+        28.0
+      ],
+      "layout_id": "L22",
+      "visual_structure": "左侧评价指标，右侧安全控制，分别列出准确性/一致性/安全/可用性及数据/表达/建议/溯源/复核。",
+      "must_preserve": "两列的标题和行项目须成对齐。"
+    },
+    {
+      "slide": 29,
+      "title": "5.1 统计分析原则与偏倚控制",
+      "shape_counts": {
+        "text": 13,
+        "autoshape": 14,
+        "picture": 5
+      },
+      "pictures": 5,
+      "tables": [],
+      "common_shape_fills": {
+        "gradient": 6,
+        "F4FAFD": 3,
+        "F8FBFD": 2,
+        "C92535": 1,
+        "B9BEC5": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        14.0,
+        15.5,
+        28.0
+      ],
+      "layout_id": "L17",
+      "visual_structure": "五条统计原则和偏倚控制：SAP、缺失、验证、泄漏、公平性。",
+      "must_preserve": "每行短标签+解释，保持统一行距。"
+    },
+    {
+      "slide": 30,
+      "title": "5.3 样本量规划：以主要结局和模型复杂度为基础",
+      "shape_counts": {
+        "text": 22,
+        "autoshape": 15,
+        "picture": 10
+      },
+      "pictures": 10,
+      "tables": [],
+      "common_shape_fills": {
+        "gradient": 3,
+        "F4FAFD": 2,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "EAF6FC": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        13.8,
+        14.0,
+        15.4,
+        15.5,
+        15.6,
+        16.1,
+        18.8,
+        28.0
+      ],
+      "layout_id": "L23",
+      "visual_structure": "横断面约2000例与纵向2500–3000例两组情景卡，内含假设、事件、复核。",
+      "must_preserve": "关键数字加突出；避免把规划情景误写成真实样本。"
+    },
+    {
+      "slide": 31,
+      "title": "6.1 总体技术路线：从临床数据治理到生成式辅助报告",
+      "shape_counts": {
+        "text": 30,
+        "autoshape": 30
+      },
+      "pictures": 0,
+      "tables": [],
+      "common_shape_fills": {
+        "FFFFFF": 10,
+        "EAF6FC": 6,
+        "F4FAFD": 3,
+        "C92535": 1,
+        "B9BEC5": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        12.1,
+        13.3,
+        15.5,
+        17.2,
+        17.5,
+        28.0
+      ],
+      "layout_id": "L12",
+      "visual_structure": "3×3蛇形技术路线，箭头从左到右、向下、再反向，覆盖数据源/治理/表型/两条研究线/验证/分层/生成式/产出。",
+      "must_preserve": "这是复杂流程图，不可退化成普通九宫格。"
+    },
+    {
+      "slide": 32,
+      "title": "6.2 项目创新点：科学任务、方法学治理与临床转化",
+      "shape_counts": {
+        "text": 18,
+        "autoshape": 13
+      },
+      "pictures": 0,
+      "tables": [],
+      "common_shape_fills": {
+        "gradient": 4,
+        "F4FAFD": 3,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "FFFFFF": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        12.1,
+        14.2,
+        14.7,
+        15.2,
+        15.5,
+        28.0
+      ],
+      "layout_id": "L08",
+      "visual_structure": "三张创新卡：科学、方法学、临床转化；每张含拟提出创新点和检验方式。",
+      "must_preserve": "每张卡片同构，底部说明创新并非算法堆叠。"
+    },
+    {
+      "slide": 33,
+      "title": "6.3 可行性与工作分工：学生、临床导师与企业协同",
+      "shape_counts": {
+        "text": 12,
+        "autoshape": 13,
+        "picture": 3
+      },
+      "pictures": 3,
+      "tables": [],
+      "common_shape_fills": {
+        "FFFFFF": 4,
+        "gradient": 4,
+        "F4FAFD": 3,
+        "C92535": 1,
+        "B9BEC5": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        15.5,
+        16.0,
+        17.2,
+        18.1,
+        28.0
+      ],
+      "layout_id": "L24",
+      "visual_structure": "三方协同分工：学生团队、临床导师与医院、合作企业；另有职责边界。",
+      "must_preserve": "角色卡要强调职责边界而不仅是分工清单。"
+    },
+    {
+      "slide": 34,
+      "title": "七、项目进度计划：24个月分阶段实施",
+      "shape_counts": {
+        "text": 29,
+        "autoshape": 22,
+        "picture": 5
+      },
+      "pictures": 5,
+      "tables": [],
+      "common_shape_fills": {
+        "gradient": 4,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "1663B4": 1,
+        "0A3468": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        10.1,
+        10.9,
+        11.5,
+        11.6,
+        12.5,
+        13.2,
+        13.8,
+        28.0
+      ],
+      "layout_id": "L25",
+      "visual_structure": "24个月甘特图，月刻度、任务标签、不同起止时间的胶囊进度条，底部浅蓝说明条。",
+      "must_preserve": "使用真实比例时间轴；本页不必强行加深蓝结论条。"
+    },
+    {
+      "slide": 35,
+      "title": "八、预期成果与评价标准",
+      "shape_counts": {
+        "text": 23,
+        "autoshape": 19
+      },
+      "pictures": 0,
+      "tables": [],
+      "common_shape_fills": {
+        "FFFFFF": 6,
+        "F4FAFD": 5,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "gradient": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        14.0,
+        14.3,
+        15.2,
+        15.5,
+        17.2,
+        28.0
+      ],
+      "layout_id": "L26",
+      "visual_structure": "五行成果清单：科研证据、模型工具、生成式原型、科研规范、学术产出。",
+      "must_preserve": "每行短标签、成果名、内容和评价标准。"
+    },
+    {
+      "slide": 36,
+      "title": "九、风险分析与替代方案",
+      "shape_counts": {
+        "text": 19,
+        "autoshape": 20
+      },
+      "pictures": 0,
+      "tables": [],
+      "common_shape_fills": {
+        "F4FAFD": 8,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "gradient": 1,
+        "FFFFFF": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        13.1,
+        14.0,
+        15.5,
+        28.0
+      ],
+      "layout_id": "L27",
+      "visual_structure": "八项风险-应对配对，2列×4行。",
+      "must_preserve": "红色用于风险，蓝色用于应对；每项必须相邻匹配。"
+    },
+    {
+      "slide": 37,
+      "title": "十、伦理、数据安全与知识产权",
+      "shape_counts": {
+        "text": 12,
+        "autoshape": 13,
+        "picture": 3
+      },
+      "pictures": 3,
+      "tables": [],
+      "common_shape_fills": {
+        "FFFFFF": 4,
+        "gradient": 4,
+        "F4FAFD": 3,
+        "C92535": 1,
+        "B9BEC5": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        15.4,
+        15.5,
+        17.2,
+        17.5,
+        28.0
+      ],
+      "layout_id": "L28",
+      "visual_structure": "三张合规支柱卡片：伦理、患者数据安全、知识产权与授权。",
+      "must_preserve": "三项同级内容，以相同卡片结构呈现。"
+    },
+    {
+      "slide": 38,
+      "title": "十一、经费预算：围绕数据检测、计算与科研产出配置",
+      "shape_counts": {
+        "text": 22,
+        "autoshape": 17,
+        "picture": 5
+      },
+      "pictures": 5,
+      "tables": [],
+      "common_shape_fills": {
+        "EEF4F8": 6,
+        "gradient": 5,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "0A3468": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        10.9,
+        12.0,
+        13.8,
+        15.5,
+        15.9,
+        22.5,
+        28.0
+      ],
+      "layout_id": "L29",
+      "visual_structure": "六类预算，左侧类目、中间进度/占比条、右侧金额和说明，底部总额。",
+      "must_preserve": "金额为视觉锚点；进度长度应按预算比例。"
+    },
+    {
+      "slide": 39,
+      "title": "项目研究边界与总结",
+      "shape_counts": {
+        "text": 19,
+        "autoshape": 13,
+        "picture": 9
+      },
+      "pictures": 9,
+      "tables": [],
+      "common_shape_fills": {
+        "gradient": 3,
+        "F4FAFD": 2,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "EAF6FC": 1
+      },
+      "font_sizes_pt": [
+        9.9,
+        12.0,
+        13.5,
+        15.0,
+        15.5,
+        17.2,
+        17.5,
+        18.8,
+        28.0
+      ],
+      "layout_id": "L30",
+      "visual_structure": "上部本项目开展/不宣称对照，下部项目总结与核心产出。",
+      "must_preserve": "项目边界和项目价值必须同时出现。"
+    },
+    {
+      "slide": 40,
+      "title": "参考文献（1）：CKM框架、TOD判定与代谢指标研究",
+      "shape_counts": {
+        "text": 13,
+        "autoshape": 14
+      },
+      "pictures": 0,
+      "tables": [],
+      "common_shape_fills": {
+        "F4FAFD": 10,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "gradient": 1,
+        "FFFFFF": 1
+      },
+      "font_sizes_pt": [
+        8.6,
+        9.9,
+        12.0,
+        15.5,
+        28.0
+      ],
+      "layout_id": "L31",
+      "visual_structure": "10条参考文献采用左右双列、每条独立浅蓝卡片。",
+      "must_preserve": "8.6pt属于参考文献特例。"
+    },
+    {
+      "slide": 41,
+      "title": "参考文献（2）：预测模型、AI评价与临床转化规范",
+      "shape_counts": {
+        "text": 14,
+        "autoshape": 15
+      },
+      "pictures": 0,
+      "tables": [],
+      "common_shape_fills": {
+        "F4FAFD": 11,
+        "C92535": 1,
+        "B9BEC5": 1,
+        "gradient": 1,
+        "FFFFFF": 1
+      },
+      "font_sizes_pt": [
+        8.1,
+        9.9,
+        12.0,
+        15.5,
+        28.0
+      ],
+      "layout_id": "L31",
+      "visual_structure": "11条参考文献采用左右双列、每条独立浅蓝卡片。",
+      "must_preserve": "8.1pt属于参考文献特例；不能强行放大导致卡片溢出。"
+    },
+    {
+      "slide": 42,
+      "title": "致谢页",
+      "shape_counts": {
+        "autoshape": 2,
+        "text": 4
+      },
+      "pictures": 0,
+      "tables": [],
+      "common_shape_fills": {
+        "C92535": 1
+      },
+      "font_sizes_pt": [
+        18.8,
+        19.0,
+        28.0,
+        36.0
+      ],
+      "layout_id": "L01",
+      "visual_structure": "结束页：左侧红色竖线；“谢谢观看”蓝色大标题，“敬请批评指正”红色副标题；下方项目归属文字。",
+      "must_preserve": "极简结束页，不加内容卡片或结论条。"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": "2.0",
+  "gates": [
+    {
+      "id": "content-integrity",
+      "mandatory": true,
+      "checks": [
+        "slide_count_equal",
+        "slide_order_equal",
+        "ordered_text_blocks_equal",
+        "table_cell_sequence_equal",
+        "formula_unit_reference_text_equal"
+      ],
+      "fail_action": "STOP_AND_ROLLBACK"
+    },
+    {
+      "id": "page-geometry",
+      "mandatory": true,
+      "checks": [
+        "slide_width_equal",
+        "slide_height_equal",
+        "per-slide-object-bounds"
+      ],
+      "fail_action": "STOP_AND_REPORT"
+    },
+    {
+      "id": "assets-preservation",
+      "mandatory": true,
+      "checks": [
+        "source_picture_sha256_preserved_or_explicitly_transformed",
+        "picture_count_audited",
+        "crop_rotation_transparency_preserved",
+        "smartart_ole_media_not_silently_dropped"
+      ],
+      "fail_action": "STOP_AND_REPORT"
+    },
+    {
+      "id": "native-editability",
+      "mandatory": true,
+      "checks": [
+        "text_remains_text",
+        "shapes_remain_shapes",
+        "tables_remain_editable_or_are_shape_based_editable_grids",
+        "no_full_slide_rasterization"
+      ],
+      "fail_action": "STOP_AND_REPORT"
+    },
+    {
+      "id": "style-conformance",
+      "mandatory": true,
+      "checks": [
+        "title_red_and_split_rule",
+        "red_blue_palette_only",
+        "capsule_and_card_roles_used_semantically",
+        "table_cell_styles_conform",
+        "font_tiers_readable",
+        "footer_and_takeaway_not_overlapping"
+      ],
+      "fail_action": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "layout-quality",
+      "mandatory": true,
+      "checks": [
+        "layout_archetype_matches_semantic_task",
+        "layout_variation_across_slide_types",
+        "visual_anchor_has_semantic_purpose",
+        "no_repeated_generic_card_wall",
+        "no_unbalanced_whitespace",
+        "no_connector_loss"
+      ],
+      "fail_action": "VISUAL_REVIEW_REQUIRED"
+    },
+    {
+      "id": "html-browser-render",
+      "mandatory": true,
+      "checks": [
+        "playwright_or_browser_rendered",
+        "real_images_displayed",
+        "dynamic_aspect_ratio",
+        "dom_overflow_and_collision_checked"
+      ],
+      "fail_action": "NO_VISUAL_PASS"
+    },
+    {
+      "id": "pptx-office-render",
+      "mandatory": true,
+      "checks": [
+        "all_slides_rendered_to_png",
+        "contact_sheet_reviewed",
+        "representative_pages_reviewed_at_full_resolution"
+      ],
+      "fail_action": "NO_FINAL_PASS"
+    }
+  ],
+  "thresholds": {
+    "reference_font_min_pt": 8.0,
+    "body_font_min_pt": 12.0,
+    "dense_body_min_pt": 10.5,
+    "title_font_pt_target": 28.0,
+    "max_out_of_bounds_text": 0,
+    "max_missing_text_blocks": 0,
+    "max_missing_source_images": 0,
+    "max_off_palette_colors": 0,
+    "slide_aspect_tolerance": 0.001
+  },
+  "visual_review_required_pages": [
+    "cover",
+    "four_quadrant",
+    "complex_table",
+    "flowchart",
+    "image_mixed",
+    "nonstandard_aspect",
+    "reference_list",
+    "all_pages_contact_sheet"
+  ],
+  "important": "Passing structural checks is not equivalent to visual acceptance. Visual gate requires rendered evidence."
+}

@@ -1,0 +1,526 @@
+{
+  "schema_version": "2.0",
+  "purpose": "Semantic layout archetypes extracted from the 42-slide Golden Sample. Use these as page-level design grammar, not as a fixed shape recipe.",
+  "source_reference": "项目汇报.pptx",
+  "archetypes": [
+    {
+      "id": "L01",
+      "name": "cover_split_hero",
+      "golden_sample_slides": [
+        1,
+        42
+      ],
+      "composition": "封面/结束页：左侧标题信息、侧边红色竖线、右侧圆形核心主题图形或极简收束。",
+      "design_rules": "不使用标准内容页页眉与底部结论条；标题文字分级，视觉主体只保留一个。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L02",
+      "name": "three_pillar_overview",
+      "golden_sample_slides": [
+        2
+      ],
+      "composition": "三张等宽纵向卡片：顶部胶囊标题、中部圆形标识、主任务、说明。",
+      "design_rules": "三项并列必须等宽、同基线；卡片底部保留足够留白。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L03",
+      "name": "risk_to_organ_flow",
+      "golden_sample_slides": [
+        3
+      ],
+      "composition": "左侧多因素来源→中央共同作用→右侧器官/临床问题。",
+      "design_rules": "关系线必须表达方向；不能用同权重卡片取代因果/机制链条。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L04",
+      "name": "two_column_contrast",
+      "golden_sample_slides": [
+        4,
+        5,
+        20,
+        39
+      ],
+      "composition": "左右双栏对照：每栏有独立标题条、同级要点；页底用一句结论收束。",
+      "design_rules": "左右不是两张任意卡片，而是严格比较两种概念/任务/模式。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L05",
+      "name": "four_quadrant_evidence",
+      "golden_sample_slides": [
+        6,
+        36
+      ],
+      "composition": "2×2独立内容区；每格有编号胶囊标题、蓝色“已有/风险”标签、红色“待解决/应对”标签和分隔线。",
+      "design_rules": "四格阅读顺序左上→右上→左下→右下；每格内部内容必须保持两段结构。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L06",
+      "name": "problem_solution_matrix",
+      "golden_sample_slides": [
+        7,
+        15,
+        16,
+        40,
+        41
+      ],
+      "composition": "矩阵/分区清单：固定列头、重复行高、浅蓝隔行底纹、关键标签单独占列。",
+      "design_rules": "表格页优先采用清晰行列而非一堆自由卡片；保证列宽与对齐。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L07",
+      "name": "hero_question_three_pillars",
+      "golden_sample_slides": [
+        8
+      ],
+      "composition": "中央大号科学问题文字块，下方三个并列问题/任务小卡片。",
+      "design_rules": "中心问题必须是全页最大信息层级；下方三项是拆解，不得反客为主。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L08",
+      "name": "three_hypothesis_cards",
+      "golden_sample_slides": [
+        9,
+        32,
+        37
+      ],
+      "composition": "三张并列或三段分区卡片，每张包含编号/命题/验证方式。",
+      "design_rules": "每个假设/创新/支柱必须有一致的内容语法。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L09",
+      "name": "hero_goal_numbered_pillars",
+      "golden_sample_slides": [
+        10
+      ],
+      "composition": "上部大段总体目标陈述，下部 4 个圆形编号 + 胶囊标题 + 一句解释。",
+      "design_rules": "上部陈述占主要视觉面积；编号节点统一直径与基线。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L10",
+      "name": "numbered_step_grid",
+      "golden_sample_slides": [
+        11,
+        18,
+        23,
+        29,
+        35
+      ],
+      "composition": "3×2 或纵向 5/6 行编号步骤；圆形编号作视觉锚点，标题与解释分层。",
+      "design_rules": "步骤数量决定网格，不要统一强行改成三栏卡片。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L11",
+      "name": "four_workstream_cards",
+      "golden_sample_slides": [
+        12,
+        27
+      ],
+      "composition": "A–D 四项研究内容/实验组；每项含角色标题、输入、任务或阶段产出。",
+      "design_rules": "同级四项相同结构；主要与次要任务通过位置/颜色层级体现。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L12",
+      "name": "funnel_to_parallel_lanes",
+      "golden_sample_slides": [
+        13,
+        14,
+        26
+      ],
+      "composition": "顶部来源/治理/人群漏斗，随后分支为两条或多条研究线；也可从多源输入汇聚到一个报告输出。",
+      "design_rules": "分支和汇聚必须由连接线表达，不允许只用位置暗示关系。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L13",
+      "name": "variable_table_plus_windows",
+      "golden_sample_slides": [
+        15
+      ],
+      "composition": "上部候选变量分类矩阵；底部三个时间窗口卡片（索引时点、预测变量窗口、结局判定窗口）。",
+      "design_rules": "这是“宽表+窗口卡片”组合，不能压成单一密集表格。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L14",
+      "name": "four_axis_outcome_matrix",
+      "golden_sample_slides": [
+        16
+      ],
+      "composition": "五列矩阵：器官轴、层级、横断面终点、纵向终点、关键限制；四行分别对应四轴。",
+      "design_rules": "列标题需紧凑但明确；肾脏主轴通过红/蓝层级突出，不能改变其它行主次逻辑。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L15",
+      "name": "index_cards_3x2",
+      "golden_sample_slides": [
+        17
+      ],
+      "composition": "六格（实际五个指数+一项使用规则）；每格含短名称、组成/表征、简要解释。",
+      "design_rules": "避免公式堆叠；同级指数卡片同尺寸，使用规则卡片作为第六格。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L16",
+      "name": "four_stage_model_flow",
+      "golden_sample_slides": [
+        19
+      ],
+      "composition": "四个横向模型卡片由箭头连接，下方单独放公平比较原则。",
+      "design_rules": "箭头方向必须表达模型逐级增强；卡片不可互相遮盖。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L17",
+      "name": "numbered_vertical_process",
+      "golden_sample_slides": [
+        21,
+        29
+      ],
+      "composition": "5 行横向步骤：编号圆形、蓝色标题、长说明。",
+      "design_rules": "行高一致；编号颜色可以按节奏区分，但必须限制在红蓝体系。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L18",
+      "name": "timeline_with_two_model_panels",
+      "golden_sample_slides": [
+        22,
+        34
+      ],
+      "composition": "时间轴/甘特图：横轴明确、阶段条长度与时间比例对应、下方或侧边说明。",
+      "design_rules": "时间线类页面不强制添加底部深蓝结论条；不允许把日期当普通卡片。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L19",
+      "name": "metric_pillars_2x2_or_3",
+      "golden_sample_slides": [
+        25
+      ],
+      "composition": "评价指标分成三大支柱或 2×2 统计方法卡片；底部再给验证层级。",
+      "design_rules": "区分度、校准度、净获益使用不同但同色系视觉符号。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L20",
+      "name": "layered_three_levels",
+      "golden_sample_slides": [
+        24
+      ],
+      "composition": "三个上下堆叠层级，每层独立色彩/边界，突出从背景→客观状态→预测概率。",
+      "design_rules": "层级箭头方向清晰；不将三层内容合并为一个总分。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L21",
+      "name": "ai_pipeline_and_report",
+      "golden_sample_slides": [
+        26
+      ],
+      "composition": "多输入来源→检索/生成/规则校验→医生复核；侧边或底部列报告项目。",
+      "design_rules": "输入、处理、输出应有不同层级；禁止把每个组件画成同样大小的长条。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L22",
+      "name": "dual_column_metrics_safeguards",
+      "golden_sample_slides": [
+        28
+      ],
+      "composition": "左侧评价指标，右侧安全控制；每栏含 4–5 行规则。",
+      "design_rules": "指标与安全规则是两种维度，需要清楚分栏。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L23",
+      "name": "dual_scenario_cards",
+      "golden_sample_slides": [
+        30
+      ],
+      "composition": "左右两张场景卡片（横断面/纵向），各有计划情景、假设、事件数和复核。",
+      "design_rules": "数值作为视觉锚点，假设和限制作次级说明。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L24",
+      "name": "three_stakeholder_cards",
+      "golden_sample_slides": [
+        33
+      ],
+      "composition": "学生、临床导师/医院、合作企业三方分工；突出职责边界。",
+      "design_rules": "不能把分工写成纯段落；每个角色需有代表性图标/徽章。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L25",
+      "name": "gantt_schedule",
+      "golden_sample_slides": [
+        34
+      ],
+      "composition": "月份刻度、垂直参考线、不同长度的圆角进度条、左侧任务名称。",
+      "design_rules": "使用真实相对时间比例；条形颜色只在红蓝系内轮换。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L26",
+      "name": "deliverable_rows",
+      "golden_sample_slides": [
+        35
+      ],
+      "composition": "5 行成果清单：图标/短标签、成果名称、交付内容、评价标准。",
+      "design_rules": "成果名称醒目，评价口径次级；不要把每行做成无层次的长段落。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L27",
+      "name": "risk_response_matrix",
+      "golden_sample_slides": [
+        36
+      ],
+      "composition": "两列或多行风险-应对配对；风险标签与对应缓解动作紧邻。",
+      "design_rules": "风险与应对必须配对，不应按两个独立列表显示。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L28",
+      "name": "three_compliance_pillars",
+      "golden_sample_slides": [
+        37
+      ],
+      "composition": "伦理、患者数据安全、知识产权三张并列卡片。",
+      "design_rules": "三类合规边界地位平等，内容密度相近。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L29",
+      "name": "budget_progress_bars",
+      "golden_sample_slides": [
+        38
+      ],
+      "composition": "左侧预算类别、中部进度/占比条、右侧金额与说明，底部总额。",
+      "design_rules": "比例条必须与金额数值一致；中性色仅用于轨道，填充沿用红蓝。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L30",
+      "name": "scope_and_summary",
+      "golden_sample_slides": [
+        39
+      ],
+      "composition": "“本项目开展/不宣称”左右对照；下半部放项目总结与核心产出。",
+      "design_rules": "边界声明要醒目但不能盖过研究总结。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    },
+    {
+      "id": "L31",
+      "name": "reference_grid_two_columns",
+      "golden_sample_slides": [
+        40,
+        41
+      ],
+      "composition": "双列参考文献卡片，每条一张浅底独立卡片，紧凑排版。",
+      "design_rules": "参考文献可使用 8–9 pt，属于例外密集页；不要强行放大导致溢出。",
+      "output_requirements": {
+        "html_component": true,
+        "pptx_native_equivalent": true,
+        "content_order_preserved": true,
+        "layout_must_scale_to_actual_page_ratio": true
+      }
+    }
+  ],
+  "global_design_grammar": {
+    "page_chrome": "Standard content slide: red title at top-left, split red/gray rule, small gray footer at bottom-right; use takeaway bar on most but not all content pages.",
+    "hierarchy": "One dominant title; one primary visual structure; secondary explanatory text; a single takeaway if needed.",
+    "card_behavior": "Cards encode semantic grouping. Do not convert every text paragraph into a card. Related items should be grouped; comparison items should align; sequential items should connect.",
+    "visual_anchors": [
+      "numbered circles",
+      "semantic icon badges",
+      "capsule section headers",
+      "arrow-connected nodes",
+      "timeline/gantt bars",
+      "matrix row labels",
+      "large hero statement",
+      "budget progress bars"
+    ],
+    "color_semantics": {
+      "red": "problem, unresolved issue, caution, important task or second branch",
+      "blue": "main research process, evidence, structure and standard module",
+      "navy": "deep or terminal stage",
+      "gray": "secondary metadata, footer, divider"
+    },
+    "text_density": "Use 13–18.8pt for normal body copy where feasible; 8.1–8.6pt is a Golden Sample exception for reference lists only. Never globally scale every text run by the same factor.",
+    "forbidden_patterns": [
+      "all pages as equal grid cards",
+      "every shape turned into a capsule",
+      "generic icon placed on every text label",
+      "all paragraphs centre-aligned",
+      "all content forced into 16:9 irrespective of source",
+      "HTML preview that replaces photos with placeholders",
+      "table cells left in original purple/green theme",
+      "connector loss",
+      "merging multiple source decks with different dimensions into one global page size"
+    ]
+  }
+}

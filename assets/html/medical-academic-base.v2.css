@@ -1,0 +1,45 @@
+/* Medical Academic PPT Restyler v2 — extracted from 42-page Golden Sample */
+:root{
+ --red:#C92535;--blue:#1663B4;--deep-blue:#124AA8;--navy:#0A3468;--maroon:#6B2630;
+ --ink:#263443;--secondary:#687586;--muted:#8B949E;--rule:#B9BEC5;--card:#F4FAFD;--white:#FFFFFF;
+ --soft-blue:#EAF6FC;--soft-stroke:#B8D7E8;--font-cjk:"Microsoft YaHei","微软雅黑",sans-serif;
+}
+*{box-sizing:border-box}
+.slide{position:relative;width:var(--slide-w,1280px);height:var(--slide-h,720px);aspect-ratio:var(--slide-ratio,16/9);overflow:hidden;background:var(--white);font-family:var(--font-cjk);color:var(--ink)}
+.slide-title{position:absolute;left:3.9%;top:2.4%;width:76.9%;font-size:28pt;line-height:1.12;font-weight:700;color:var(--red)}
+.title-rule{position:absolute;left:3.9%;top:12.1%;width:58.9%;height:0.58%;background:var(--red)}
+.title-rule::after{content:"";position:absolute;left:100%;top:0;width:33.3%;height:100%;background:var(--rule)}
+.footer{position:absolute;right:3.9%;bottom:1.8%;font-size:9.9pt;color:var(--muted);font-weight:700;text-align:right}
+.capsule{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:999px;color:var(--white);font-weight:700;background:linear-gradient(180deg,var(--blue),var(--deep-blue));box-shadow:0 5px 10px rgba(10,52,104,.18);padding:8px 20px}
+.capsule.red{background:linear-gradient(180deg,var(--red),var(--maroon))}
+.capsule.navy{background:linear-gradient(180deg,var(--navy),var(--navy))}
+.card{background:var(--card);border:1px solid var(--soft-stroke);border-radius:18px;box-shadow:0 5px 12px rgba(10,52,104,.10);padding:22px 24px}
+.card.white{background:var(--white)}
+.status-label{font-size:15pt;font-weight:700;color:var(--blue)}
+.status-label.red{color:var(--red)}
+.body-copy{font-size:15pt;line-height:1.32;font-weight:700;color:var(--ink)}
+.secondary-copy{font-size:13pt;line-height:1.28;font-weight:700;color:var(--secondary)}
+.number-badge{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--blue);color:var(--white);font-weight:700;font-size:21pt;box-shadow:0 4px 10px rgba(10,52,104,.18)}
+.number-badge.red{background:var(--red)}
+.takeaway{position:absolute;left:4.7%;right:4.7%;bottom:2.9%;height:50px;border-radius:999px;background:linear-gradient(180deg,var(--blue),var(--deep-blue));box-shadow:0 5px 10px rgba(10,52,104,.18);display:flex;align-items:center;color:var(--white);font-weight:700;font-size:15.5pt;padding:0 28px 0 56px}
+.takeaway::before{content:"✓";position:absolute;left:14px;width:25px;height:25px;background:var(--white);color:var(--blue);border-radius:50%;display:grid;place-items:center;font-size:12pt}
+.grid-2x2{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:18px}
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.grid-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.matrix{width:100%;border-collapse:separate;border-spacing:0 6px;font-weight:700;font-size:13pt}
+.matrix th{background:var(--blue);color:var(--white);padding:12px 14px;border-radius:12px;text-align:center}
+.matrix td{background:var(--card);padding:12px 14px;border-top:1px solid var(--soft-stroke);border-bottom:1px solid var(--soft-stroke)}
+.matrix tr:nth-child(even) td{background:#FFFFFF}
+.matrix td:first-child{border-left:1px solid var(--soft-stroke);border-radius:10px 0 0 10px;color:var(--blue);white-space:nowrap}
+.matrix td:last-child{border-right:1px solid var(--soft-stroke);border-radius:0 10px 10px 0}
+.flow-node{background:var(--card);border:1.5px solid var(--blue);border-radius:14px;padding:18px;box-shadow:0 4px 9px rgba(10,52,104,.10)}
+.flow-node.red{border-color:var(--red)}
+.flow-arrow{color:var(--blue);font-size:24px;font-weight:700;display:grid;place-items:center}
+.timeline{position:relative;display:grid;grid-template-columns:repeat(5,1fr);align-items:center}
+.timeline::before{content:"";position:absolute;left:4%;right:4%;top:50%;height:2px;background:var(--soft-stroke)}
+.timeline-point{position:relative;z-index:1;display:grid;justify-items:center;gap:8px}
+.gantt-track{height:12px;border-radius:999px;background:#EEF4F8;overflow:hidden}
+.gantt-bar{height:100%;border-radius:999px;background:linear-gradient(180deg,var(--blue),var(--deep-blue))}
+.gantt-bar.red{background:linear-gradient(180deg,var(--red),var(--maroon))}
+.reference-card{background:var(--card);border:1px solid var(--soft-stroke);border-radius:10px;padding:12px 15px;font-size:8.5pt;line-height:1.25;color:var(--ink);font-weight:700}
+/* Do not use a generic card grid for every slide. Select a semantic archetype first. */

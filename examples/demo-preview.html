@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8">
+<title>PPT Preview — final.pptx</title>
+<style>
+:root {
+  --blue:#1663B4;--navy:#0A3468;
+  --red:#C92535;--body:#263443;
+}
+body { background:#2b3138; font-family:"Microsoft YaHei",sans-serif; margin:0; }
+#bar { position:sticky; top:0; background:#1d2228; color:#cfd8e3; padding:8px 16px;
+  font-size:14px; z-index:9; }
+#bar button { margin-right:8px; cursor:pointer; }
+#grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:14px; padding:16px; }
+.slide { position:relative; width:1280px; height:720px; background:#FFFFFF;
+  overflow:hidden; box-shadow:0 4px 18px rgba(0,0,0,.4); }
+.thumb-cell { cursor:pointer; }
+.thumb-cap { font-size:12px; color:#cfd8e3; margin-bottom:4px; white-space:nowrap;
+  overflow:hidden; text-overflow:ellipsis; }
+.thumb-wrap { width:320px; height:180px; overflow:hidden; }
+.thumb-slide { transform:scale(.25); transform-origin:top left; width:1280px; height:720px; }
+.full { display:none; margin:24px auto; }
+.slide-label { position:absolute; top:2px; left:6px; right:6px; font-size:13px;
+  color:transparent; z-index:5; white-space:nowrap; overflow:hidden; }
+body.single .thumb-slide { display:none; }
+body.grid .full { display:none; }
+body.grid .thumb-slide { width:100%; height:auto; }
+body.single .full { display:block; }
+.el { position:absolute; box-sizing:border-box; }
+.tx { width:100%; height:100%; white-space:pre-wrap; word-break:break-all;
+  line-height:1.28; font-weight:700; overflow:hidden; padding:2px; }
+.pic { position:absolute; display:flex; align-items:center; justify-content:center;
+  background:#eef2f6; border:1px dashed #b9bec5; border-radius:6px; color:#8b949e; font-size:11px; }
+.tblwrap { position:absolute; overflow:hidden; }
+.tbl { border-collapse:collapse; width:100%; height:100%; font-size:11px; }
+.tbl td { border:1px solid #b9bec5; padding:2px 4px; color:#263443; background:#fff; }
+.chart { position:absolute; background:#f2f6fa; border:1px solid #b9bec5;
+  display:flex; align-items:center; justify-content:center; color:#687586; font-size:11px; }
+</style></head><body class="grid">
+<div id="bar">
+  <strong>final.pptx</strong> — 2 slides
+  <button onclick="document.body.className='grid'">All pages</button>
+  <span style="color:#8b949e">Click a thumbnail to view a single page; click a full page to go back</span>
+</div>
+<div id="grid"><div class="thumb-cell"><div class="thumb-cap">1. content</div><div class="thumb-wrap"><div class="slide thumb-slide" id="t1"><div class="el" style="left:151.2px;top:226.7px;width:982.5px;height:113.4px;"><div class="tx" style="font-size:37.4px;color:##263443;text-align:none;display:flex;flex-direction:column;justify-content:flex-start;">示例学术汇报（虚构数据）</div></div><div class="el" style="left:226.7px;top:377.9px;width:755.8px;height:75.6px;"><div class="tx" style="font-size:18.7px;color:##263443;text-align:none;display:flex;flex-direction:column;justify-content:flex-start;">演示专用 · 数据为随机生成</div></div></div></div></div><div class="thumb-cell"><div class="thumb-cap">2. 1.1 背景与现状</div><div class="thumb-wrap"><div class="slide thumb-slide" id="t2"><div class="el" style="left:75.6px;top:37.8px;width:755.8px;height:56.7px;"><div class="tx" style="font-size:37.4px;color:##263443;text-align:none;display:flex;flex-direction:column;justify-content:flex-start;">1.1 背景与现状</div></div><div class="el" style="left:75.6px;top:151.2px;width:529.1px;height:340.1px;background:#EAF6FC;border-radius:10px;box-shadow:0 2px 6px rgba(10,52,104,.12);"></div><div class="el" style="left:111.1px;top:181.4px;width:151.2px;height:37.8px;"><div class="tx" style="font-size:21.5px;color:#124AA8;text-align:none;display:flex;flex-direction:column;justify-content:flex-start;">观察指标</div></div><div class="el" style="left:272.1px;top:181.4px;width:302.3px;height:75.6px;"><div class="tx" style="font-size:18.7px;color:##263443;text-align:none;display:flex;flex-direction:column;justify-content:flex-start;">样本有效率 86.4%（示例随机数）</div></div><div class="pic" style="left:83.1px;top:188.2px;width:24.2px;height:24.2px;">&#128444;</div></div></div></div></div>
+<div id="fulls"><div class="slide full" id="f1"><div class="slide-label">1. content</div><div class="el" style="left:151.2px;top:226.7px;width:982.5px;height:113.4px;"><div class="tx" style="font-size:37.4px;color:##263443;text-align:none;display:flex;flex-direction:column;justify-content:flex-start;">示例学术汇报（虚构数据）</div></div><div class="el" style="left:226.7px;top:377.9px;width:755.8px;height:75.6px;"><div class="tx" style="font-size:18.7px;color:##263443;text-align:none;display:flex;flex-direction:column;justify-content:flex-start;">演示专用 · 数据为随机生成</div></div></div><div class="slide full" id="f2"><div class="slide-label">2. 1.1 背景与现状</div><div class="el" style="left:75.6px;top:37.8px;width:755.8px;height:56.7px;"><div class="tx" style="font-size:37.4px;color:##263443;text-align:none;display:flex;flex-direction:column;justify-content:flex-start;">1.1 背景与现状</div></div><div class="el" style="left:75.6px;top:151.2px;width:529.1px;height:340.1px;background:#EAF6FC;border-radius:10px;box-shadow:0 2px 6px rgba(10,52,104,.12);"></div><div class="el" style="left:111.1px;top:181.4px;width:151.2px;height:37.8px;"><div class="tx" style="font-size:21.5px;color:#124AA8;text-align:none;display:flex;flex-direction:column;justify-content:flex-start;">观察指标</div></div><div class="el" style="left:272.1px;top:181.4px;width:302.3px;height:75.6px;"><div class="tx" style="font-size:18.7px;color:##263443;text-align:none;display:flex;flex-direction:column;justify-content:flex-start;">样本有效率 86.4%（示例随机数）</div></div><div class="pic" style="left:83.1px;top:188.2px;width:24.2px;height:24.2px;">&#128444;</div></div></div>
+<script>
+document.querySelectorAll('.thumb-slide').forEach(function(el){
+  el.addEventListener('click', function(){
+    document.body.className='single';
+    var t=document.getElementById('f'+el.id.slice(1));
+    document.querySelectorAll('.full').forEach(function(f){f.style.display='none';});
+    if(t) t.style.display='block';
+    window.scrollTo(0,0);
+  });
+});
+document.querySelectorAll('.full').forEach(function(el){
+  el.addEventListener('click', function(){ document.body.className='grid'; });
+});
+</script>
+</body></html>
